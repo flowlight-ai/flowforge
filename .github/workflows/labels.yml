@@ -1,4 +1,4 @@
-﻿# OpenRoute Labels - Auto-label Issues and PRs
+# OpenRoute Labels - Auto-label Issues and PRs
 # Uses GitHub-provided labeler for path-based labeling
 # Also syncs labels defined in this file
 
@@ -56,7 +56,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Sync labels
-        uses: crazy-max/ghaction-github-labeler@v5
+        uses: crazy-max/ghaction-github-labeler@v7
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           yaml-file: .github/labels.yml
